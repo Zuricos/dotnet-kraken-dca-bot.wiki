@@ -1,3 +1,14 @@
+# Prerequisites
+- Kraken Pro API Keys
+    - DCA - Service: 
+        - Funds Permission: Query
+        - Orders and Trades: Create & Modify orders
+    - Mail - Service:
+        - Funds Permission: Query
+        - Orders and Trades: Query open orders & trades
+        - Orders and Trades: Query closed orders & trades
+- Google Account with 16 char Application Password. (Required for mail-service)
+
 # Installation
 1. Copy the compose.yaml and the docker.*.secrets-template.json files to a directory:
 
