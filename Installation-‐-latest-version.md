@@ -1,4 +1,4 @@
-# Installation - latest
+# Installation
 1. Copy the compose.yaml and the docker.*.secrets-template.json files to a directory:
 
 2. In the shell go to this directory.
