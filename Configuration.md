@@ -40,5 +40,6 @@ MailOptions__HourOfDay=6 # At which time you like to get the mail (24h format UT
 MailOptions__CryptoPair=XBTCHF #same as in OrderOptions
 MailOptions__Crypto=BTC # the crypto your bying (for Mail stuff)
 MailOptions__Fiat=CHF # same as in CultureOptions
+MailOptions__HistoryStartDate # from which date the mail service should fetch closed orders from kraken. Format: yyyy-MM-dd -> if not this format service wont start
 
 ```
