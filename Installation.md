@@ -10,7 +10,7 @@
 - Google Account with 16 char Application Password. (Required for mail-service)
 
 # Installation
-1. Copy the compose.yaml and the docker.*.secrets-template.json files to a directory:
+1. Copy the compose.yaml and the docker.*.secrets-template.json files to a directory.
 
 2. In the shell go to this directory.
 
